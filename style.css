@@ -1,0 +1,154 @@
+header{
+    background-color: rgb(255, 255, 255);
+}
+
+.container{
+    max-width: 1200px;
+    margin:0 auto ;
+    padding: 0 15px;
+}
+
+.header-top-bar{    
+    background-color: #dad868;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo{
+    font-size: 23px;
+    font-weight: bold;
+    color: rgb(102, 81, 81);
+}
+
+.main-nav{
+    background-color: #9245d1;
+    padding:0 20px;
+    margin-bottom: 15px;
+}
+
+.main-nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav ul li a{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    padding: 15px 0;
+    text-decoration: none; /* azert kell hogy ne legyen aláhuzva */
+    display: block;
+    
+}
+
+footer{
+    background-color: #3b97d3;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.foresz{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background-color: white;
+    background-color: rgb(255, 255, 255);
+}
+
+.bal_oldal{
+    background-color: #f7cac9;
+    padding: 40px;
+    text-align: justify; /*sorkizártan igazit*/
+    background-image: linear-gradient(rgba(61, 56, 56, 0.5), rgba(56, 52, 52, 0.8)), url('anyad.jpg');
+    color: rgb(255, 255, 255);
+
+    /* Teljes körű kitöltés*/
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+    background-position: center;
+
+    min-height: 50vh;
+    
+    display: flex;
+    flex-direction: column;
+     box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.3);
+     border-radius: 15px;
+}
+
+.jobb_oldal{
+    /*background-color: #a7edf7;*/
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+
+
+.jobb_doboz{
+    background-color: #858585;
+    padding: 10px;
+    flex-grow: 0.3;
+    box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+
+.welcome{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #ffffff;
+    margin-top: 40px;
+}
+
+
+
+.termekek{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+}
+
+.termek_db{
+    border: 1px solid #ffffff;
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    text-align: center;
+
+}
+
+.termek-kep-tarto{
+    width: 100%;
+    margin-bottom: 10px;
+    height: 150px;
+    background: #ffffff;
+    
+}
+
+.termek-felirat{
+    font-weight: bold;
+    color: #000000;
+}
+
+.logo-nemtom{
+    width: 300px;
+}
+
+.vanyurmartatanarno{
+text-align: center;
+display: flex;
+}
+.Milu{
+    text-align: left;
+}
